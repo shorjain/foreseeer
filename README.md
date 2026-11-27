@@ -1,6 +1,6 @@
 # Foreseeer
 
-**A product of [Anekone](https://anekone.com).**
+**A product of [anēkone](https://anekone.com).**
 
 Demand forecasting for local retail, right in your browser. Drop in a CSV of your sales history and get a multi-method forecast (trend, seasonality, and a confidence range) in about two seconds. Nothing gets uploaded anywhere. All the math happens on your machine.
 
@@ -16,22 +16,22 @@ Demand forecasting for local retail, right in your browser. Drop in a CSV of you
 - Shows the quick stats first: average daily sales, volatility, week-over-week growth, and the best day
 - Runs 100% in the browser. Sales data never leaves the device.
 
-## Ask Anekone
+## Ask anēkone
 
-The About page includes a small assistant that answers questions about Anekone and Foreseeer. It answers only from a short fact list (`PROFILE` in `worker.js`) and uses Google's Gemini API. The API key never touches the browser: a small Cloudflare Worker sits in the middle and holds it, so the key can't be read from the page source.
+The About page includes a small assistant that answers questions about anēkone and Foreseeer. It answers only from a short fact list (`PROFILE` in `worker.js`) and uses Google's Gemini API. The API key never touches the browser: a small Cloudflare Worker sits in the middle and holds it, so the key can't be read from the page source.
 
 The Worker handles busy periods gracefully: it starts with a lighter model, waits and retries on a "high demand" (429/503) response, and falls back to a second model before giving up. If it still can't answer, visitors see a friendly message pointing them to info.anekone@gmail.com.
 
 ## Tech
 
-Plain HTML, CSS, and vanilla JavaScript. No framework, no build step, no npm. Fonts are Syne, DM Sans, and DM Mono from Google Fonts (plus Space Grotesk for the Anekone wordmark). The assistant backend is one Cloudflare Worker calling the Gemini API.
+Plain HTML, CSS, and vanilla JavaScript. No framework, no build step, no npm. Fonts are Syne, DM Sans, and DM Mono from Google Fonts (plus Space Grotesk for the anēkone wordmark). The assistant backend is one Cloudflare Worker calling the Gemini API.
 
 ## Files
 
 | File | What it is |
 |------|------------|
 | `index.html` | Landing page plus the whole forecasting engine (all the JS lives here) |
-| `about.html` | About page (the company behind the product) plus the Ask Anekone assistant |
+| `about.html` | About page (the company behind the product) plus the Ask anēkone assistant |
 | `worker.js` | The Cloudflare Worker `ask-anekone`: the assistant's backend, where the API key lives |
 | `Images/` | Favicons and a sample CSV |
 
@@ -78,4 +78,4 @@ info.anekone@gmail.com
 
 ## License
 
-© 2026 Anekone. All rights reserved.
+© 2026 anēkone. All rights reserved.
