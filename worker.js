@@ -17,7 +17,9 @@ const ALLOWED_ORIGINS = [
 ];
 
 // Tried in order. Each model is retried on 429 / 503 before moving to the next.
-const MODELS = ["gemini-2.5-flash-lite", "gemini-2.5-flash"];
+// "-latest" aliases track Google's current Flash-Lite / Flash models, so retirements
+// of pinned versions (as happened with gemini-2.5-*) don't take the assistant down.
+const MODELS = ["gemini-flash-lite-latest", "gemini-flash-latest"];
 const RETRIES_PER_MODEL = 2;
 const RETRY_STATUSES = new Set([429, 503]);
 
@@ -121,6 +123,9 @@ export default {
             .trim();
           return json({ reply: reply || `I don't have an answer for that. Please email ${CONTACT}.` }, 200, cors);
         }
+
+        // Visible in the Worker's Logs (Observability); never sent to the browser.
+        console.error(`Gemini ${model} attempt ${attempt + 1}: HTTP ${res.status}`, (await res.text()).slice(0, 300));
 
         if (!RETRY_STATUSES.has(res.status)) break; // other error: try the next model
         if (attempt < RETRIES_PER_MODEL) await sleep(600 * (attempt + 1));
