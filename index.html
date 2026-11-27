@@ -73,6 +73,29 @@
             transition: opacity 0.15s;
         }
         nav a:hover { opacity: 1; }
+        nav { display: flex; align-items: center; gap: 18px; }
+        nav a.by-pill {
+            font-family: 'DM Mono', monospace;
+            font-size: 12px;
+            letter-spacing: 0.3px;
+            padding: 5px 12px;
+            border: 1px solid rgba(255,255,255,0.28);
+            border-radius: 999px;
+            transition: opacity 0.15s, border-color 0.15s;
+        }
+        nav a.by-pill:hover { border-color: rgba(255,255,255,0.6); }
+        footer a { color: rgba(255,255,255,0.75); text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.25); }
+        footer a:hover { color: white; }
+        footer p + p { margin-top: 6px; }
+        nav a.by-pill { white-space: nowrap; }
+        @media (max-width: 480px) {
+            .header-inner { padding: 0 16px; gap: 10px; }
+            .logo { font-size: 21px; gap: 8px; }
+            .logo img { width: 24px !important; height: 24px !important; }
+            nav { gap: 10px; }
+            nav a { font-size: 14px; }
+            nav a.by-pill { font-size: 11px; padding: 4px 9px; }
+        }
 
         .hero {
             position: relative;
@@ -610,7 +633,8 @@
             Foresee<span>er</span>
         </div>
         <nav>
-            <a href="about.html">About Me</a>
+            <a href="about.html">About</a>
+            <a href="https://anekone.com" class="by-pill">by Anekone</a>
         </nav>
     </div>
 </header>
@@ -750,11 +774,12 @@
 <section class="contact-section" id="contact">
     <h2>Ready to forecast smarter?</h2>
     <p>Built for local retailers who want real data, not intuition.</p>
-    <a href="mailto:shorjain@gmail.com" class="contact-email">shorjain@gmail.com</a>
+    <a href="mailto:info.anekone@gmail.com" class="contact-email">info.anekone@gmail.com</a>
 </section>
 
 <footer>
-    <p>© 2025 Foreseeer — All computation runs locally. Your data stays yours.</p>
+    <p>© 2026 Foreseeer · A product of <a href="https://anekone.com">Anekone</a></p>
+    <p>All computation runs locally. Your data stays yours.</p>
 </footer>
 
 <script>

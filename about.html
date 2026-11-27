@@ -6,8 +6,8 @@
     <link rel="apple-touch-icon" href="Images/apple-touch-icon.png">
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Me - Foreseeer</title>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <title>About - Foreseeer by Anekone</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 
     <style>
         :root {
@@ -109,18 +109,39 @@
             padding: 70px 24px;
         }
 
-        .photo-wrap {
+        .badge-wrap {
             text-align: center;
             margin-bottom: 50px;
         }
 
-        .photo-wrap img {
-            width: 200px;
-            height: 200px;
-            object-fit: cover;
-            border-radius: 50%;
-            border: 5px solid white;
-            box-shadow: 0 12px 40px rgba(102,126,234,0.35);
+        .anekone-badge {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+            padding: 34px 48px 28px;
+            background: #0B0F1A;
+            border: 1px solid #232a3a;
+            border-radius: 20px;
+            color: #F4F6FA;
+            text-decoration: none;
+            transition: border-color 0.2s;
+        }
+        .anekone-badge:hover { border-color: #3B5BFD; }
+        .anekone-badge svg { width: 96px; height: 96px; display: block; }
+        .anekone-wordmark {
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+            font-size: 30px;
+            letter-spacing: -0.5px;
+            line-height: 1;
+        }
+        .anekone-badge small {
+            font-family: 'DM Mono', monospace;
+            font-size: 11px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #A7AFBF;
         }
 
         .bio {
@@ -168,7 +189,8 @@
             box-shadow: 0 12px 30px rgba(109,92,230,0.2);
         }
 
-        .card-icon { font-size: 40px; margin-bottom: 14px; }
+        .card-icon { margin-bottom: 14px; color: var(--accent2); }
+        .card-icon svg { width: 40px; height: 40px; display: inline-block; }
 
         .card h3 {
             font-family: 'Syne', sans-serif;
@@ -211,6 +233,9 @@
             font-size: 14px;
             font-family: 'DM Mono', monospace;
         }
+        footer a { color: rgba(255,255,255,0.75); text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.25); }
+        footer a:hover { color: white; }
+        footer p + p { margin-top: 6px; }
 
         .ask-section { max-width: 720px; margin: 0 auto 60px; }
 
@@ -406,40 +431,44 @@
 
 <section class="page-hero">
     <div class="page-hero-content">
-        <div class="page-eyebrow">The Person Behind the Product</div>
-        <h1>About Me</h1>
+        <div class="page-eyebrow">The Company Behind the Product</div>
+        <h1>Built by Anekone</h1>
     </div>
 </section>
 
 <div class="content">
-    <div class="photo-wrap">
-        <img src="Images/Shorjainpic.jpeg" alt="Shorya Jain">
+    <div class="badge-wrap">
+        <a class="anekone-badge" href="https://anekone.com" aria-label="Anekone, visit anekone.com">
+            <svg viewBox="0 0 120 120" aria-hidden="true"><g stroke="#fff" stroke-width="5" stroke-linecap="round"><line x1="60" y1="60" x2="60" y2="18"/><line x1="60" y1="60" x2="96.4" y2="39"/><line x1="60" y1="60" x2="96.4" y2="81"/><line x1="60" y1="60" x2="60" y2="102"/><line x1="60" y1="60" x2="23.6" y2="81"/><line x1="60" y1="60" x2="23.6" y2="39"/></g><g fill="#fff"><circle cx="60" cy="18" r="8"/><circle cx="96.4" cy="39" r="8"/><circle cx="96.4" cy="81" r="8"/><circle cx="60" cy="102" r="8"/><circle cx="23.6" cy="81" r="8"/><circle cx="23.6" cy="39" r="8"/></g><circle cx="60" cy="60" r="15" fill="#3B5BFD"/></svg>
+            <span class="anekone-wordmark">anēkone</span>
+            <small>anekone.com</small>
+        </a>
     </div>
 
     <div class="bio">
-        <h2>Hi, I'm Shorya Jain.</h2>
-        <p>I've always been interested in how businesses make decisions related to supply, demand, and pricing.</p>
-        <p>That's why I built Foreseeer: to turn economics, forecasting, and code into something practical for local shops. I believe quantitative models shouldn't be locked behind enterprise software: they should be accessible to every business owner.</p>
+        <h2>Foreseeer is a product of Anekone.</h2>
+        <p>Anekone is an AI research and product company building intelligent tools for people and businesses around the world.</p>
+        <p>Foreseeer is its demand intelligence product for small and local retailers, helping shops stock smarter and cut inventory costs.</p>
     </div>
 
-    <!-- AI Easter Egg: Ask Shorya -->
+    <!-- AI Easter Egg: Ask Anekone -->
     <div class="ask-section" id="ask">
         <div class="ask-label">✦ AI Easter Egg</div>
-        <div class="ask-title">Or just ask me.</div>
-        <p class="ask-sub">Don't feel like scrolling a bio? This little assistant answers questions about me, my projects, and Foreseeer!</p>
+        <div class="ask-title">Or just ask.</div>
+        <p class="ask-sub">Have a question? This little assistant answers questions about Anekone and Foreseeer.</p>
 
         <div class="ask-card">
             <div class="ask-head">
-                <div class="ask-avatar">S</div>
+                <div class="ask-avatar">A</div>
                 <div>
-                    <div class="ask-who">Ask Shorya</div>
-                    <div class="ask-status">online · answers from my profile</div>
+                    <div class="ask-who">Ask Anekone</div>
+                    <div class="ask-status">online · answers about Anekone and Foreseeer</div>
                 </div>
             </div>
             <div class="ask-messages" id="ask-messages" aria-live="polite"></div>
             <div class="ask-chips" id="ask-chips"></div>
             <div class="ask-composer">
-                <textarea id="ask-input" rows="1" placeholder="Ask about my projects, experience, skills…" aria-label="Your question"></textarea>
+                <textarea id="ask-input" rows="1" placeholder="Ask a question…" aria-label="Your question"></textarea>
                 <button class="ask-send" id="ask-send" aria-label="Send">Send</button>
             </div>
         </div>
@@ -449,19 +478,19 @@
 
     <div class="cards">
         <div class="card">
-            <div class="card-icon">💻</div>
-            <h3>My Coding Journey</h3>
-            <p>I started off learning javascript and have now moved on to various different languages including javascript, python, and HTML.</p>
+            <div class="card-icon"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="10" r="3"/><circle cx="32" cy="10" r="3"/><circle cx="8" cy="30" r="3"/><circle cx="32" cy="30" r="3"/><circle cx="20" cy="20" r="3.5"/></svg></div>
+            <h3>Many perspectives</h3>
+            <p>Every forecast weighs several signals at once: trend, weekly seasonality, and more than one forecasting method.</p>
         </div>
         <div class="card">
-            <div class="card-icon">🎯</div>
-            <h3>My Mission</h3>
-            <p>Make quantitative models simple and accessible for everyday businesses, not just the top companies.</p>
+            <div class="card-icon"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 10 L20 20 M32 10 L20 20 M8 30 L20 20 M32 30 L20 20"/><circle cx="20" cy="20" r="4"/></svg></div>
+            <h3>One intelligence</h3>
+            <p>Those signals resolve into one clear answer: a forecast with an honest confidence range, ready to act on.</p>
         </div>
         <div class="card">
-            <div class="card-icon">🌄</div>
-            <h3>Outside of Coding</h3>
-            <p>I love all sports including football, basketball, and volleyball!</p>
+            <div class="card-icon"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="20" cy="20" r="13"/><path d="M7 20 H33 M20 7 C14 13 14 27 20 33 M20 7 C26 13 26 27 20 33"/></svg></div>
+            <h3>Built for everyone</h3>
+            <p>Quantitative tools shouldn't be locked behind enterprise software. Foreseeer runs in any browser, for any shop.</p>
         </div>
     </div>
 
@@ -471,20 +500,21 @@
 </div>
 
 <footer>
-    <p>© 2025 Foreseeer — All rights reserved.</p>
+    <p>© 2026 Foreseeer · A product of <a href="https://anekone.com">Anekone</a></p>
+    <p>All computation runs locally. Your data stays yours.</p>
 </footer>
 
 <script>
     
 /* cloudfare worker */
     
-const WORKER_URL = "https://ask-shorya.shorjain.workers.dev/";
+const WORKER_URL = "https://ask-anekone.anekone.workers.dev/";
 
 const STARTERS = [
 "What is Foreseeer?",
-"What's Shorya's experience?",
-"What are his skills?",
-"How does this chatbot work?",
+"What is Anekone?",
+"What does the name Anekone mean?",
+"How accurate are the forecasts?",
 ];
 
 var messagesEl = document.getElementById("ask-messages");
@@ -496,7 +526,7 @@ var convo = [];
 
 footEl.innerHTML = "Powered by Gemini.";
 
-addBot("Hi! I'm Shorya's assistant. Ask me anything about him or about Foreseeer.");
+addBot("Hi! I'm the Anekone assistant. Ask me anything about Anekone or Foreseeer.");
 STARTERS.forEach(function (q) {
 var b = document.createElement("button");
 b.className = "ask-chip";
@@ -531,7 +561,7 @@ convo.push({ role: "assistant", content: reply });
 }).catch(function (err) {
 thinking.remove();
 
-addBot("⚠️ " + ((err && err.message) ? err.message : "Couldn't reach the server."));
+addBot("Sorry, I can't answer right now. Please try again in a moment, or email info.anekone@gmail.com.");
 console.error(err);
 }).then(function () {
 setBusy(false);
