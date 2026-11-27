@@ -23,7 +23,7 @@ const MODELS = ["gemini-flash-lite-latest", "gemini-flash-latest"];
 const RETRIES_PER_MODEL = 2;
 const RETRY_STATUSES = new Set([429, 503]);
 
-const CONTACT = "info.anekone@gmail.com";
+const CONTACT = "info@anekone.com";
 
 // The ONLY facts the assistant may use. One fact per line.
 const PROFILE = [

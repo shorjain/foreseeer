@@ -20,7 +20,7 @@ Demand forecasting for local retail, right in your browser. Drop in a CSV of you
 
 The About page includes a small assistant that answers questions about anēkone and Foreseeer. It answers only from a short fact list (`PROFILE` in `worker.js`) and uses Google's Gemini API. The API key never touches the browser: a small Cloudflare Worker sits in the middle and holds it, so the key can't be read from the page source.
 
-The Worker handles busy periods gracefully: it starts with a lighter model, waits and retries on a "high demand" (429/503) response, and falls back to a second model before giving up. If it still can't answer, visitors see a friendly message pointing them to info.anekone@gmail.com.
+The Worker handles busy periods gracefully: it starts with a lighter model, waits and retries on a "high demand" (429/503) response, and falls back to a second model before giving up. If it still can't answer, visitors see a friendly message pointing them to info@anekone.com.
 
 ## Tech
 
@@ -74,7 +74,7 @@ The forecasting engine runs entirely in the browser, so no sales data is sent an
 
 ## Contact
 
-info.anekone@gmail.com
+info@anekone.com
 
 ## License
 
